@@ -1,0 +1,6 @@
+from "./types" import type { User }
+from "./types" export type { User }
+
+export function greet(user: User): string {
+  return `Hi ${user.name}!`
+}
